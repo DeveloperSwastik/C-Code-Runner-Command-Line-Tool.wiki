@@ -1,6 +1,7 @@
 **C Code Runner**
 
 - [Home](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki)
+- [Downloads](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/Downloads)
 
 **Documentations**
 
