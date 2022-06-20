@@ -2,8 +2,6 @@
   <img alt="Logo Image" src="https://raw.githubusercontent.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/main/Images/C%20Code%20Runner%20Logo.png">
 </p>
 
-# Documentation of C Code Runner Version 1.0
-
 > _Download C Code Runner Version 1.0 [Download Version 1.0 Latest Patch Release](https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download)_
 
 > _What new in patch update 1.0.1: Minor bugs fixes_
