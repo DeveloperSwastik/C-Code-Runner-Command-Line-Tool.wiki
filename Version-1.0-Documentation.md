@@ -1,11 +1,12 @@
-
 <p align="center">
   <img alt="Logo Image" src="https://raw.githubusercontent.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/main/Images/C%20Code%20Runner%20Logo.png">
 </p>
 
 # Documentation of C Code Runner Version 1.0
 
-> _Download C Code Runner Version 1.0 [Download Version 1.0](https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download)_
+> _Download C Code Runner Version 1.0 [Download Version 1.0 Latest Patch Release](https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download)_
+
+> _What new in patch update 1.0.1: Minor bugs fixes_
 
 ## Table of Contents
 
@@ -23,7 +24,7 @@
 
 _Step 1: Download **C_Code_Runner.zip** file by clicking below download link._
 
-<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">Download Latest Version</a>
+<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">Download Version 1.0 Latest Patch Release</a>
 
 _Step 2: Extract the **c_code_runner.zip** file for getting **c_code_runner.exe** file_
 
@@ -74,7 +75,7 @@ c_code_runner --about About
 
 _Step 1: Download **C_Code_Runner.zip** file by clicking below download link._
 
-<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">Download Latest Version</a>
+<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">Download Version 1.0 Latest Patch Release</a>
 
 _Step 2: Extract the **c_code_runner.zip** file for getting **c_code_runner.exe** file_
 
