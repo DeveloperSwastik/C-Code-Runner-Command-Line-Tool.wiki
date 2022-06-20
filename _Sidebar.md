@@ -5,4 +5,4 @@
 
 **Documentations**
 
-- [Version 1.0](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/Version-1.0-Docs)
+- [Version 1.0](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/Version-1.0-Documentation)
