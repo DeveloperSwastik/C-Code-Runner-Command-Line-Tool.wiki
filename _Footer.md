@@ -1,3 +1,3 @@
 <p align="center">
-    <strong>|| © <a href="https://github.com/DeveloperSwastik">DeveloperSwastik</a> ||<strong>
+    <img alt="Footer Image" src="https://drive.google.com/uc?export=view&id=1fttjHOS1jsLLtWjowkQXCtgz67HPFYJu">
 </p>
