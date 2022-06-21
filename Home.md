@@ -2,6 +2,8 @@
   <img alt="Logo Image" src="https://raw.githubusercontent.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/main/Images/C%20Code%20Runner%20Logo.png">
 </p>
 
+***
+
 <p align="center">
 <a href="https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki">
   <img alt="Home" src="https://cdn-icons-png.flaticon.com/128/1946/1946436.png" width='55px'>
@@ -18,6 +20,7 @@
 <a href="https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki">
 </p>
 
+***
 ## Table of Contents
 
 - [About C Code Runner](#about-c-code-runner-)
