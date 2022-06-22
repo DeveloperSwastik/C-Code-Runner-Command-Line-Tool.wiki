@@ -41,7 +41,7 @@
 
 _Step 1: Download **C_Code_Runner.zip** file by clicking below download link._
 
-<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">Download Version 1.0 Latest Patch Release</a>
+<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">_Download Version 1.0 Latest Patch Release_</a>
 
 _Step 2: Extract the **c_code_runner.zip** file for getting **c_code_runner.exe** file_
 
@@ -92,7 +92,7 @@ c_code_runner --about About
 
 _Step 1: Download **C_Code_Runner.zip** file by clicking below download link._
 
-<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">Download Version 1.0 Latest Patch Release</a>
+<a href="https://drive.google.com/uc?id=11OtYJ2jX9YkhWzaTVbSzEA9zHTe3xqxB&export=download">_Download Version 1.0 Latest Patch Release_</a>
 
 _Step 2: Extract the **c_code_runner.zip** file for getting **c_code_runner.exe** file_
 
@@ -141,7 +141,7 @@ c_code_runner --run Start_process
 c_code_runner --about About
 ```
 
-- _If you want to know the currently installed version of C Code Runner. Use the command given below and press enter.
+- _If you want to know the currently installed version of C Code Runner. Use the command given below and press enter._
 
 ```
 c_code_runner --version
