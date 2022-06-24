@@ -20,3 +20,89 @@
 </p>
 
 ***
+
+## Table of Contents
+
+- [FileNotFoundError](#filenotfounderror-)
+- [FileNameNotGivenError](#filnNamenotgivenerror-)
+- [DirectoryNotFoundError](#directorynotfounderror-)
+- [CompilationError](#compilationerror-)
+- [ArgumentNotPassError](#argumentnotpasserror-)
+- [InvalidArgumentError](#invalidargumenterror-)
+
+## FileNotFoundError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+------------------------------------
+Compilation Doesn't Starts ....
+FileNotFoundError: File 'file_name.c' not exists ..
+------------------------------------
+```
+
+_About the error: This error occurs when your pass a file name which doesn't exists in you system._
+
+## FileNameNotGivenError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+------------------------------------
+Compilation Doesn't Starts ....
+FileNameNotGivenError: C file name not given ....
+------------------------------------
+```
+
+_About the error: This error occurs when you don’t pass the file name of c file._
+
+## DirectoryNotFoundError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+------------------------------------
+Compilation Doesn't Starts ....
+DirectoryNotFoundError: Directory 'file_name.c' not exists ...
+------------------------------------
+```
+
+_About the error: This error occurs when you pass a directory location which does not exists in your system._
+
+## NotADirectoryError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+------------------------------------
+Compilation Doesn't Starts ....
+NotADirectoryError: Given path 'C:\\dirs\\path\\file_name.c' is not a path of directory ...
+------------------------------------
+```
+
+_About the error: This error occurs when you pass directory name with file name, because of this utility can't able to find directory._
+
+## CompilationError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+CompilationError: There is error in compilation of file_name.c
+```
+
+_About the error: This error occurs when there is an error in the compilation process._
+
+## ArgumentNotPassError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+---------------------------------------------------------
+ArgumentNotPassError: You doesn't pass any argument .....
+---------------------------------------------------------
+```
+
+_About the error: This error occurs when you doesn't passes any argument to the utility._
+
+## InvalidArgumentError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+------------------------------------------------------------------
+InvalidArgumentError: Given value to argument is invalid .........
+------------------------------------------------------------------
+```
