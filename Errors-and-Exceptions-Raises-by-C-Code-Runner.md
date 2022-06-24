@@ -24,7 +24,7 @@
 ## Table of Contents
 
 - [FileNotFoundError](#filenotfounderror-)
-- [FileNameNotGivenError](#filnNamenotgivenerror-)
+- [FileNameNotGivenError](#filenamenotgivenerror-)
 - [DirectoryNotFoundError](#directorynotfounderror-)
 - [CompilationError](#compilationerror-)
 - [ArgumentNotPassError](#argumentnotpasserror-)
