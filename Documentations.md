@@ -23,17 +23,34 @@
 ## Table of Contents
 
 - [Active C Code Runner Releases Documentation](#active-c-code-runner-releases-documentation-)
-- [Looking for A Specific Version Release Documantion?](#specific-version)
+  - [Looking for A Specific Version Release Documantion?](#specific-version)
+- [Active C Code Runner Uninstaller Releases Documentation](#active-c-code-runner-releases-uninstaller-documentation-)
+  - [Looking for A Specific Version Release Documantion?](#specific-uninstaller-version)
 
 ## Active C Code Runner Releases Documentation [🔝](#table-of-contents)
 
 |Vesion          |Documentation                                                                                                                             |
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------|
-|_Latest Version_|[Documntation](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.0-Documentation)|
+|_Latest Version_|[Documntation](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.1-Documentation)|
 
 <a name="specific-version"></a>
-## Looking for A Specific Version Release Documantion? [🔝](#table-of-contents)
+### Looking for A Specific Version Release Documantion? [🔝](#table-of-contents)
 
 |Vesions      |Documentation                                                                                                                             |
 |-------------|------------------------------------------------------------------------------------------------------------------------------------------|
+|_Version 1.1_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.1-Documentation)|
 |_Version 1.0_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.0-Documentation)|
+
+
+## Active C Code Runner Uninstaller Releases Documentation [🔝](#table-of-contents)
+
+|Vesion          |Documentation                                                                                                                               |
+|----------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+|_Latest Version_|[Documntation](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Uninstaller-Version-1.0-Documentation)|
+
+<a name="specific-uninstaller-version"></a>
+### Looking for A Specific Version Release Documantion? [🔝](#table-of-contents)
+
+|Vesions      |Documentation                                                                                                                               |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+|_Version 1.0_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Uninstaller-Version-1.0-Documentation)|
