@@ -26,6 +26,7 @@
   - [Looking for A Specific Version Release Documantion?](#specific-version)
 - [Active C Code Runner Uninstaller Releases Documentation](#active-c-code-runner-releases-uninstaller-documentation-)
   - [Looking for A Specific Version Release Documantion?](#specific-uninstaller-version)
+- [Errors and Exceptions Raises by C Code Runner](#errors-and-exceptions-raises-by-c-code-runner-)
 
 ## Active C Code Runner Releases Documentation [🔝](#table-of-contents)
 
@@ -54,3 +55,8 @@
 |Vesions      |Documentation                                                                                                                               |
 |-------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 |_Version 1.0_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Uninstaller-Version-1.0-Documentation)|
+
+
+## Errors and Exceptions Raises by C Code Runner [🔝](#table-of-contents)
+
+_Documentation: [Read Documentation about Error and Exeptions](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/Errors-and-Exceptions-Raises-by-C-Code-Runner)_ 
