@@ -85,7 +85,7 @@ c_code_runner --about About
 
 > _Note 1: If you are using any code editor having its own terminal like VScode then you have to restart the software to refresh it's terminal._
 
-> _If you got error the please retry the installation process or try second method._
+> _If you got error the please use [C Code Runner Debugger](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Debugger-Version-1.0-Documentation) or try second method._
 
 <a name="method-2"></a>
 ### Method 2 : [🔝](#table-of-contents)

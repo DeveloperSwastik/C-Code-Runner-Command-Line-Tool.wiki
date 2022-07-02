@@ -28,6 +28,9 @@
 - [C Code Runner Uninstaller Releases](#c-code-runner-uninstaller-releases-)
   - [Looking for A Specific Version Release?](#specific-uninstaller-version)
   - [Looking for a Version Specific Patch Release?](#specific-uninstaller-version-patch)
+- [C Code Runner Debugger Releases](#c-code-runner-debugger-releases-)
+  - [Looking for A Specific Version Release?](#specific-debugger-version)
+  - [Looking for a Version Specific Patch Release?](#specific-debugger-version-patch)
 
 
 
@@ -55,7 +58,6 @@
 |_Version 1.0.0_|2022-18-06  |<a href="https://drive.google.com/uc?id=1g_Dbk4JnAGNijAPuZP-9_gcD9B5mvZFn&export=download">Download Version 1.0.0</a>|[Version 1.0 Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.0-Documentation)|
 
 
-
 ## C Code Runner Uninstaller Releases [🔝](#table-of-contents)
 
 |Vesion                                    |Release Date  |Download Link                                                                                                                 |Documentation                                                                                          |
@@ -75,3 +77,24 @@
 |Vesions        |Release Date|Download Link                                                                                                        |Documentation                                                                                                                                           |
 |---------------|------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 |_Version 1.0.0_|2022-24-06  |<a href="https://drive.google.com/uc?id=177fRnuIuX7vTTNHavr0R_FKtHd-52U8V&export=download">Download Version 1.0.0</a>|[Version 1.0 Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Uninstaller-Version-1.0-Documentation)|
+
+
+## C Code Runner Debugger Releases [🔝](#table-of-contents)
+
+|Vesion                                    |Release Date  |Download Link                                                                                                                 |Documentation                                                                                                                            |
+|------------------------------------------|--------------|------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+|_Latest Version {Recommended to download}_|2022-02-07    |<a href="https://drive.google.com/uc?id=1ii6dQ2nj1U5C5NcOFp4NNJnV8bBPk8n6&export=download">Download Latest Version</a>        |[Documntation](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Debugger-Version-1.0-Documentation)|
+
+<a name="specific-debugger-version"></a>
+### Looking for A Specific Version Release? [🔝](#table-of-contents)
+
+|Vesions      |Maintance status|Release Date|Last Patch Release Date|End of support   |Download Link                                                                                                                        |Documentation                                                                                                                                        |
+|-------------|----------------|------------|-----------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+|_Version 1.0_|                |2022-02-07  |2022-02-07             |-----------------|<a href="https://drive.google.com/uc?id=1ii6dQ2nj1U5C5NcOFp4NNJnV8bBPk8n6&export=download">Download Version 1 With Latest Updates</a>|[Version 1.0 Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Debugger-Version-1.0-Documentation)|
+
+<a name="specific-debugger-version-patch"></a>
+### Looking for a Version Specific Patch Release? [🔝](#table-of-contents)
+
+|Vesions        |Release Date|Download Link                                                                                                        |Documentation                                                                                                                                        |
+|---------------|------------|---------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+|_Version 1.0.0_|2022-02-07  |<a href="https://drive.google.com/uc?id=1ii6dQ2nj1U5C5NcOFp4NNJnV8bBPk8n6&export=download">Download Version 1.0.0</a>|[Version 1.0 Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Debugger-Version-1.0-Documentation)|

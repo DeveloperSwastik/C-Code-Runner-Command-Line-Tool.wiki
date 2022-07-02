@@ -57,6 +57,20 @@
 |_Version 1.0_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Uninstaller-Version-1.0-Documentation)|
 
 
+## Active C Code Runner Debugger Releases Documentation [🔝](#table-of-contents)
+
+|Vesion          |Documentation                                                                                                                               |
+|----------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+|_Latest Version_|[Documntation](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Uninstaller-Version-1.0-Documentation)|
+
+<a name="specific-uninstaller-version"></a>
+### Looking for A Specific Version Release Documantion? [🔝](#table-of-contents)
+
+|Vesions      |Documentation                                                                                                                               |
+|-------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+|_Version 1.0_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Uninstaller-Version-1.0-Documentation)|
+
+
 ## Errors and Exceptions Raises by C Code Runner [🔝](#table-of-contents)
 
 _Documentation: [Read Documentation about Error and Exeptions](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/Errors-and-Exceptions-Raises-by-C-Code-Runner)_ 
