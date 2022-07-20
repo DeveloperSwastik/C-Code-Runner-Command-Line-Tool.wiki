@@ -32,13 +32,14 @@
 
 |Vesion          |Documentation                                                                                                                             |
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------|
-|_Latest Version_|[Documntation](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.1-Documentation)|
+|_Latest Version_|[Documntation](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-2.0-Documentation)|
 
 <a name="specific-version"></a>
 ### Looking for A Specific Version Release Documantion? [🔝](#table-of-contents)
 
 |Vesions      |Documentation                                                                                                                             |
 |-------------|------------------------------------------------------------------------------------------------------------------------------------------|
+|_Version 2.0_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-2.0-Documentation)|
 |_Version 1.1_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.1-Documentation)|
 |_Version 1.0_|[Documentaion](https://github.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/wiki/C-Code-Runner-Installer-Version-1.0-Documentation)|
 

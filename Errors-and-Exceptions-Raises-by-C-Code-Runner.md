@@ -24,6 +24,7 @@
 ## Table of Contents
 
 - [FileNotFoundError](#filenotfounderror-)
+- [FileExistsError](#fileexistserror-)
 - [FileNameNotGivenError](#filenamenotgivenerror-)
 - [DirectoryNotFoundError](#directorynotfounderror-)
 - [CompilationError](#compilationerror-)
@@ -41,6 +42,17 @@ FileNotFoundError: File 'file_name.c' not exists ..
 ```
 
 _About the error: This error occurs when your pass a file name which doesn't exists in you system._
+
+## FileExistsError [🔝](#table-of-contents)
+
+_How error looks:_
+```
+------------------------------------
+FileExistsError: File '{file_name}.c' already exists ...
+------------------------------------
+```
+
+_About the error: This error occurs when your pass a file name which already exists in you system._
 
 ## FileNameNotGivenError [🔝](#table-of-contents)
 
