@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Logo Image" src="https://raw.githubusercontent.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/main/Images/C%20Code%20Runner%20Logo.png">
+  <img alt="Logo Image" src="https://drive.google.com/uc?export=view&id=1zgWmvzfmzoJsn0x1QjTtX2vr6VnZnK_Q">
 </p>
 
 ***
@@ -80,7 +80,7 @@ c_code_runner --about About
 > _If it show the output similar to given below. Then congratulations **c_code_runner** utility is successfully installed in your machine._
 
 <p align="center">
-  <img alt="Output Image" src="https://raw.githubusercontent.com/DeveloperSwastik/C-Code-Runner-Command-Line-Tool/main/Images/screen%20shot.png">
+  <img alt="Output Image" src="https://drive.google.com/uc?export=view&id=1akPKoQJCjrwHro-haU4eGMivCcyQevYT">
 </p>
 
 > _Note 1: If you are using any code editor having its own terminal like VScode then you have to restart the software to refresh it's terminal._
